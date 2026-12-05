@@ -1,5 +1,5 @@
 # lessons
-
+Essential Linux commands, terminal operations, and Linux fundamentals for cybersecurity.
 Welcome to LinuxMastery!
 
 This repository contains my Linux learning journey, essential terminal commands, networking fundamentals, and cybersecurity concepts.
